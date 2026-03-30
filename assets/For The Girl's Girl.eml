@@ -1,0 +1,712 @@
+Delivered-To: toryvick20@gmail.com
+Received: by 2002:a05:7108:544b:b0:50b:7205:ee28 with SMTP id e11csp1154714gdw;
+        Sat, 13 Dec 2025 12:36:56 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IFJTDSLZIgy/4pJ2RVnB954ANGsGq3DnYnc8CW41+JKg5/zvpr8B6guj4YPV3seD36Zczd3
+X-Received: by 2002:a05:690e:1248:b0:644:60d9:8671 with SMTP id 956f58d0204a3-64555680695mr4889182d50.86.1765658216610;
+        Sat, 13 Dec 2025 12:36:56 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1765658216; cv=none;
+        d=google.com; s=arc-20240605;
+        b=g2Qunchqz0L1OignGxqPsVX+qDIwkVmUsKMrv1ZnbWkyyr22xDcdrExSrLadDTUPOd
+         UxKmnfNjFauY72lQL3HSElQoVqag2vyYremNn1Z0QBG1HtbbBaTMkBMVlA4i6Gn/oKPy
+         mUJ02aZFJjoX8GebU9O++GWzW4kDPHTyTMohY3zyQCjgmxun0MqBJEbgE+01s4eoPdeC
+         kF5ScCcvsl0SfK6pTP38aNhS9SSSCT7Yzu/NztnfXJxE1/ktPbuPU2KkL4MiACDrW9dw
+         lJvu03mIQ8vfJVjOKf07UWqfDNrkLNjnbaFMMSv1ulLAe44Y/etjd7/fDU/fb4KnpKDj
+         +iQg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:list-unsubscribe-post:list-unsubscribe:list-id
+         :feedback-id:message-id:date:to:reply-to:from:subject:dkim-signature
+         :dkim-signature;
+        bh=sitkqz2xSMLApnY5v5fVuZLJ1QVLaNIeI8ErqSkuCoA=;
+        fh=a+GYDXCgl+9uIv9nEkzBFwJ2ZCtr3rvj0kFNi1ho5EA=;
+        b=JSyWKcmzPl0jvP+fnEKPT6db2A6ZKrU6oQo/H5LbH9pNB23t9SUocgGjL7Uo8GR6nH
+         kjCpi8WUAEVi/4IXDfB0/DFheyjLMgci63+l2RbuHXif7AAXHucnMfT30/mGG8rgd4sB
+         czD0+jTmV0vNzIiBFh6HlhzuUefHzWK8qv67UDqhUlilivXWIco4whKFEUJBcKIgVuBN
+         X3NDNyLUUbdLO3//LNr1AQYRrhyiwp4ccG14DkqdxggTvjipojtarXXpNQtuUAwwZN13
+         VYpGstlbS1+X7u1/YjJlgdOsapjDt1NBnHDpznvYyqJQmrYYLtW0U6Lek3LW9I8pjZ4F
+         MTyg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.mcsv.net header.s=k2 header.b=eSfWZZ1V;
+       dkim=pass header.i=@mailchimpapp.com header.s=k3 header.b=RaXPx5Yg;
+       spf=pass (google.com: domain of bounce-mc.us13_231468726.4917535-20b43c3f93@mail184.atl61.mcsv.net designates 205.201.135.184 as permitted sender) smtp.mailfrom=bounce-mc.us13_231468726.4917535-20b43c3f93@mail184.atl61.mcsv.net;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mailchimpapp.com
+Return-Path: <bounce-mc.us13_231468726.4917535-20b43c3f93@mail184.atl61.mcsv.net>
+Received: from mail184.atl61.mcsv.net (mail184.atl61.mcsv.net. [205.201.135.184])
+        by mx.google.com with ESMTPS id 00721157ae682-78e749e81besi56180987b3.123.2025.12.13.12.36.56
+        for <toryvick20@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Sat, 13 Dec 2025 12:36:56 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-mc.us13_231468726.4917535-20b43c3f93@mail184.atl61.mcsv.net designates 205.201.135.184 as permitted sender) client-ip=205.201.135.184;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.mcsv.net header.s=k2 header.b=eSfWZZ1V;
+       dkim=pass header.i=@mailchimpapp.com header.s=k3 header.b=RaXPx5Yg;
+       spf=pass (google.com: domain of bounce-mc.us13_231468726.4917535-20b43c3f93@mail184.atl61.mcsv.net designates 205.201.135.184 as permitted sender) smtp.mailfrom=bounce-mc.us13_231468726.4917535-20b43c3f93@mail184.atl61.mcsv.net;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mailchimpapp.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=gmail.mcsv.net;
+	s=k2; t=1765658216; x=1765744616;
+	bh=sitkqz2xSMLApnY5v5fVuZLJ1QVLaNIeI8ErqSkuCoA=;
+	h=Subject:From:Reply-To:To:Date:Message-ID:X-MC-User:Feedback-ID:
+	 List-ID:List-Unsubscribe:List-Unsubscribe-Post:Content-Type:
+	 MIME-Version:CC:Date:Subject:From;
+	b=eSfWZZ1VjaMj7rwxWYLGFQfCuzmPQVnJhK12lrAw8GR79UD0PtSFeT6a0oZ4WwzmS
+	 ocp5u/pPRaCWPBoWw9fZekyujeuXxPFvb/2BwJDJ1YoG34K4Fx2DfSHNzw55A7OSx+
+	 PBj3IihOGxpLi/F77GDmFnspPHm+3DSXo9OiE6It95euNfTTIbiOCd/RlzF3dOs+Ew
+	 jkrjxx7/T98zQTgWt6oQ02bMdoRQD4KLMxJpiP/lsIW0BSPjs0BIZ6JnoZLkd5sBBM
+	 wp0vucGPoZ9ZZzNYMxFT7Md2dc/Bxz6s93/VrvXmmdE/GSzVJ70PjvhCKEdnB2cOJo
+	 SCCnOJNjIfWog==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mailchimpapp.com;
+	s=k3; t=1765658216; x=1765928216;
+	i=owolerose@231468726.mailchimpapp.com;
+	bh=sitkqz2xSMLApnY5v5fVuZLJ1QVLaNIeI8ErqSkuCoA=;
+	h=Subject:From:Reply-To:To:Date:Message-ID:X-MC-User:Feedback-ID:
+	 List-ID:List-Unsubscribe:List-Unsubscribe-Post:Content-Type:
+	 MIME-Version:CC:Date:Subject:From;
+	b=RaXPx5YgA5F0vHy00uc6cVC50BO0Nce1RqznNztjGmbmJonfB8a8zIHlKUbm69wQk
+	 IgUZ3JAQPXZ96EWUAMtJ4Kn8QpUUtnRV2/ZPIwFcp/q8lj+PSZBWp1KpV4yuCjHdAZ
+	 UB+7m3UuLTtr3dxjWUYBqLKLhRpyvL9LooRPqb9GhdKP8zOskvGih04uxr+eGrGfYC
+	 JYjiXCULminG4U0gOrSzydeu7DPPBemXyC2lx4B6LZeeNsxDZWaTcHDbpK9t3QVxwB
+	 hAJWygpYthMsHV/o0YxkMEeaYIGYQImXy1aJSv9AIaHGHM+llghhypWskvrXxlpiCI
+	 wzjV9b6/ZVigA==
+Received: from localhost (localhost [127.0.0.1])
+	by mail184.atl61.mcsv.net (Mailchimp) with ESMTP id 4dTJ5h1xnKz5R2Wlg
+	for <toryvick20@gmail.com>; Sat, 13 Dec 2025 20:36:56 +0000 (GMT)
+Subject: =?utf-8?Q?For=20The=20Girl=27s=20Girl?=
+From: Akwubo rose <owolerose@231468726.mailchimpapp.com>
+Reply-To:  <owolerose@gmail.com>
+To: =?utf-8?Q??= <toryvick20@gmail.com>
+Date: Sat, 13 Dec 2025 20:36:56 +0000
+Message-ID: <87e974bf491380d57d263ba6e.20b43c3f93.20251213203652.943c15da82.7a911fd2@mail184.atl61.mcsv.net>
+X-Mailer: Mailchimp Mailer - **CID943c15da8220b43c3f93**
+X-Campaign: mailchimp87e974bf491380d57d263ba6e.943c15da82
+X-campaignid: mailchimp87e974bf491380d57d263ba6e.943c15da82
+X-Report-Abuse: Please report abuse for this campaign here: https://mailchimp.com/contact/abuse/?u=87e974bf491380d57d263ba6e&id=943c15da82&e=20b43c3f93
+X-MC-User: 87e974bf491380d57d263ba6e
+Feedback-ID: 231468726:231468726.4917535:us13:mc
+List-ID: 87e974bf491380d57d263ba6emc list <87e974bf491380d57d263ba6e.726609.list-id.mcsv.net>
+X-Accounttype: ff
+List-Unsubscribe: <https://gmail.us13.list-manage.com/unsubscribe?u=87e974bf491380d57d263ba6e&id=b75a2c5963&t=h&e=20b43c3f93&c=943c15da82>, <mailto:unsubscribe-mc.us13_87e974bf491380d57d263ba6e.943c15da82-20b43c3f93@unsubscribe.mailchimpapp.net?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Content-Type: multipart/alternative; boundary="_----------=_MCPart_1874567703"
+MIME-Version: 1.0
+
+This is a multi-part message in MIME format
+
+--_----------=_MCPart_1874567703
+Content-Type: text/plain; charset="utf-8"; format="fixed"
+Content-Transfer-Encoding: quoted-printable
+
+** Girl=E2=80=99s Girls Don=E2=80=99t GateKeep=E2=80=A6
+------------------------------------------------------------
+
+Hey =2C
+
+Here=E2=80=99s the secret to a long-lasting fragrance you won=E2=80=99t fi=
+nd anywhere! And 50% off any fragrance you purchase from NOW till the 26th=
+ December 2025
+
+P.S. The boy=E2=80=99s won=E2=80=99t know what hit em=E2=80=A6
+Fill Me In ()
+
+Not interested in my email content=2C but still down to know the tricks to=
+ every fragrance?
+Update preferences below or click the unsubscribe button to stop these ema=
+ils.
+You can update your preferences (https://gmail.us13.list-manage.com/profil=
+e?u=3D87e974bf491380d57d263ba6e&id=3Db75a2c5963&e=3D20b43c3f93&c=3D943c15da8=
+2) or unsubscribe (https://gmail.us13.list-manage.com/unsubscribe?u=3D87e9=
+74bf491380d57d263ba6e&id=3Db75a2c5963&t=3Db&e=3D20b43c3f93&c=3D943c15da82)
+
+=E2=80=94Elixir=E2=80=94by=E2=80=94q=E2=80=94
+0903-867-33328
+32 Leha Road=2C Behind City College=2C Karu. Abuja.
+https://gmail.us13.list-manage.com/track/click?u=3D87e974bf491380d57d263ba=
+6e&id=3D57b000446d&e=3D20b43c3f93
+--_----------=_MCPart_1874567703
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn=
+:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:of=
+fice"><head>
+<!--[if gte mso 15]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+<meta charset=3D"UTF-8" />
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge" />
+<meta name=3D"viewport" content=3D"width=3Ddevice-width=2C initial-scale=
+=3D1" />
+<title>For The Girl's Girl</title>
+<link rel=3D"preconnect" href=3D"https://fonts.googleapis.com" />
+<link rel=3D"preconnect" href=3D"https://fonts.gstatic.com" crossorigin=3D=
+"" />
+<!--[if !mso]><!--><link rel=3D"stylesheet" type=3D"text/css" id=3D"newGo=
+ogleFontsStatic" href=3D"https://fonts.googleapis.com/css?family=3DArvo:40=
+0=2C400i=2C700=2C700i=2C900=2C900i" /><!--<![endif]--><style>img{-ms-inte=
+rpolation-mode:bicubic;}
+table=2C td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+=2EmceStandardButton=2C .mceStandardButton td=2C .mceStandardButton td a{mso=
+-hide:all!important;}
+p=2C a=2C li=2C td=2C blockquote{mso-line-height-rule:exactly;}
+p=2C a=2C li=2C td=2C body=2C table=2C blockquote{-ms-text-size-adjust:100=
+%;-webkit-text-size-adjust:100%;}
+=2EmcnPreviewText{display:none!important;}
+=2EbodyCell{margin:0 auto;padding:0;width:100%;}
+=2EExternalClass=2C .ExternalClass p=2C .ExternalClass td=2C .ExternalClass=
+ div=2C .ExternalClass span=2C .ExternalClass font{line-height:100%;}
+=2EReadMsgBody=2C .ExternalClass{width:100%;}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!im=
+portant;font-size:inherit!important;font-family:inherit!important;font-wei=
+ght:inherit!important;line-height:inherit!important;}
+body{height:100%;margin:0;padding:0;width:100%;background:#ffffff;}
+p{margin:0;padding:0;}
+table{border-collapse:collapse;}
+td=2C p=2C a{word-break:break-word;}
+h1=2C h2=2C h3=2C h4=2C h5=2C h6{display:block;margin:0;padding:0;}
+img=2C a img{border:0;height:auto;outline:none;text-decoration:none;}
+a[href^=3D"tel"]=2C a[href^=3D"sms"]{color:inherit;cursor:default;text-d=
+ecoration:none;}
+=2EmceColumn .mceButtonLink=2C
+            .mceColumn-1 .mceButtonLink=2C
+            .mceColumn-2 .mceButtonLink=2C
+            .mceColumn-3 .mceButtonLink=2C
+            .mceColumn-4 .mceButtonLink{min-width:30px;}
+div[contenteditable=3D"true"]{outline:0;}
+=2EmceImageBorder{display:inline-block;}
+=2EmceImageBorder img{border:0!important;}
+body=2C #bodyTable{background-color:rgb(244=2C 244=2C 244);}
+=2EmceText=2C .mcnTextContent=2C .mceLabel{font-family:"Helvetica Neue"=2C H=
+elvetica=2C Arial=2C Verdana=2C sans-serif;}
+=2EmceText=2C .mcnTextContent=2C .mceLabel{color:rgb(0=2C 0=2C 0);}
+=2EmceText h1=2C .mceText p=2C .mceText label=2C .mceText input{margin-botto=
+m:0;}
+=2EmceSpacing-12 .mceInput + .mceErrorMessage{margin-top:-6px;}
+=2EmceSpacing-24 .mceInput + .mceErrorMessage{margin-top:-12px;}
+=2EmceInput{background-color:transparent;border:2px solid rgb(208=2C 208=2C=
+ 208);width:60%;color:rgb(77=2C 77=2C 77);display:block;}
+=2EmceInput[type=3D"radio"]=2C .mceInput[type=3D"checkbox"]{float:left;mar=
+gin-right:12px;display:inline;width:auto!important;}
+=2EmceLabel > .mceInput{margin-bottom:0;margin-top:2px;}
+=2EmceLabel{display:block;}
+=2EmceText p=2C .mcnTextContent p{color:rgb(0=2C 0=2C 0);font-family:"Helvet=
+ica Neue"=2C Helvetica=2C Arial=2C Verdana=2C sans-serif;font-size:16px;fo=
+nt-weight:normal;line-height:1.5;mso-line-height-alt:150%;text-align:cente=
+r;letter-spacing:0;direction:ltr;margin:0;}
+=2EmceText h1=2C .mcnTextContent h1{color:rgb(0=2C 0=2C 0);font-family:"Helv=
+etica Neue"=2C Helvetica=2C Arial=2C Verdana=2C sans-serif;font-size:31px;=
+font-weight:bold;line-height:1.5;mso-line-height-alt:150%;text-align:cente=
+r;letter-spacing:0;direction:ltr;}
+=2EmceText a=2C .mcnTextContent a{color:rgb(0=2C 0=2C 0);font-style:normal;f=
+ont-weight:normal;text-decoration:underline;direction:ltr;}
+#d13 p=2C #d13 h1=2C #d13 h2=2C #d13 h3=2C #d13 h4=2C #d13 ul{text-align:c=
+enter;}
+@media only screen and (max-width: 480px) {
+body=2C table=2C td=2C p=2C a=2C li=2C blockquote{-webkit-text-size-adjust=
+:none!important;}
+body{width:100%!important;min-width:100%!important;}
+body.mobile-native{-webkit-user-select:none;user-select:none;transition:tr=
+ansform 0.2s ease-in;transform-origin:top center;}
+colgroup{display:none;}
+=2EmceLogo img=2C .mceImage img=2C .mceSocialFollowIcon img{height:auto!impo=
+rtant;}
+=2EmceWidthContainer{max-width:660px!important;}
+=2EmceColumn=2C .mceColumn-2{display:block!important;width:100%!important;}
+=2EmceColumn-forceSpan{display:table-cell!important;width:auto!important;}
+=2EmceColumn-forceSpan .mceButton a{min-width:0!important;}
+=2EmceReverseStack{display:table;width:100%;}
+=2EmceColumn-1{display:table-footer-group;width:100%!important;}
+=2EmceColumn-3{display:table-header-group;width:100%!important;}
+=2EmceColumn-4{display:table-caption;width:100%!important;}
+=2EmceKeepColumns .mceButtonLink{min-width:0;}
+=2EmceBlockContainer=2C .mceSpacing-24{padding-right:16px!important;padding-=
+left:16px!important;}
+=2EmceBlockContainerE2E{padding-right:0;padding-left:0;}
+=2EmceImage=2C .mceLogo{width:100%!important;height:auto!important;}
+=2EmceText img{max-width:100%!important;}
+=2EmceFooterSection .mceText=2C .mceFooterSection .mceText p{font-size:16px!=
+important;line-height:140%!important;}
+=2EmceText p{margin:0;font-size:16px!important;line-height:1.5!important;mso=
+-line-height-alt:150%;}
+=2EmceText h1{font-size:31px!important;line-height:1.5!important;mso-line-he=
+ight-alt:150%;}
+=2EbodyCell{padding-left:16px!important;padding-right:16px!important;}
+=2EmceButtonContainer{width:fit-content!important;max-width:fit-content!impo=
+rtant;}
+=2EmceButtonLink{padding:18px 28px!important;font-size:16px!important;}
+#b6{padding:12px 0!important;}
+#b6 table=2C #b29 table{margin-left:auto!important;margin-right:auto!impor=
+tant;float:none!important;}
+#b7 table{float:none!important;margin:0 auto!important;}
+#b7{padding:22px 24px 30px!important;}
+#b7 .mceButtonLink{padding-top:16px!important;padding-bottom:16px!importan=
+t;font-size:24px!important;}
+#b13 .mceTextBlockContainer{padding:12px 16px!important;}
+#gutterContainerId-13=2C #gutterContainerId-26=2C #gutterContainerId-27=2C=
+ #gutterContainerId-28{padding:0!important;}
+#b26 .mceTextBlockContainer{padding:51px 24px 33px 48px!important;}
+#b27 .mceTextBlockContainer{padding:11px 24px 14px 26px!important;}
+#b28 .mceTextBlockContainer{padding:12px 24px!important;}
+#b29{padding:8px 24px 14px!important;}
+}
+@media only screen and (max-width: 640px) {
+=2EmceClusterLayout td{padding:4px!important;}
+}</style></head>
+<body>
+<!--
+-->
+<!--[if !gte mso 9]><!----><span class=3D"mcnPreviewText" style=3D"displa=
+y:none; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opa=
+city:0; overflow:hidden; visibility:hidden; mso-hide:all;">i have somethin=
+g for you</span><!--<![endif]-->
+<!--
+-->
+<div style=3D"display: none; max-height: 0px; overflow: hidden;">=CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD</div><div styl=
+e=3D"display:none;"><img src=3D"https://gmail.us13.list-manage.com/track/o=
+pen.php?u=3D87e974bf491380d57d263ba6e&id=3D943c15da82&e=3D20b43c3f93" hei=
+ght=3D"1" width=3D"1" style=3D"display:none;" alt=3D""></div>
+<center>
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" height=3D"100%" wi=
+dth=3D"100%" id=3D"bodyTable" style=3D"background-color: rgb(244=2C 244=2C=
+ 244);">
+<tbody><tr>
+<td class=3D"bodyCell" align=3D"center" valign=3D"top">
+<table id=3D"root" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%"><tbody data-block-id=3D"4" class=3D"mceWrapper"><tr><td style=3D=
+"background-color:transparent" valign=3D"top" align=3D"center" class=3D"mc=
+eSectionHeader"><!--[if (gte mso 9)|(IE)]><table align=3D"center" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"660" style=3D"width:66=
+0px;"><tr><td><![endif]--><table border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"max-width:660px" role=3D"presentation"><t=
+body><tr><td style=3D"background-color:#ffffff" valign=3D"top" class=3D"mc=
+eWrapperInner"><table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"3"><tb=
+ody><tr class=3D"mceRow"><td style=3D"background-position:center;backgroun=
+d-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation=
+"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"top" c=
+lass=3D"mceColumn" id=3D"mceColumnId--4" data-block-id=3D"-4" colspan=3D"1=
+2" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"background-c=
+olor:#a56e86;padding-top:8px;padding-bottom:14px;padding-right:24px;paddin=
+g-left:24px;border:0;border-radius:0" valign=3D"top" class=3D"mceImageBloc=
+kContainer" align=3D"center" id=3D"b29"><div><!--[if !mso]><!--></div><ta=
+ble align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"10%" style=3D"border-collapse:separate;margin:0;vertical-align:top;ma=
+x-width:10%;width:10%;height:auto" role=3D"presentation" data-testid=3D"im=
+age-29"><tbody><tr><td style=3D"border:0;border-radius:0;margin:0" valign=
+=3D"top"><img alt=3D"" src=3D"https://mcusercontent.com/87e974bf491380d57d=
+263ba6e/images/bd3e62a4-e38b-5718-313b-80e80f4e2bac.jpeg" width=3D"61.2" h=
+eight=3D"auto" style=3D"display:block;max-width:100%;height:auto;border-ra=
+dius:0" class=3D"imageDropZone mceLogo" data-block-id=3D"29" /></td></tr><=
+/tbody></table><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<span class=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical=
+-align:top;margin:0"><img role=3D"presentation" class=3D"imageDropZone mce=
+Logo" src=3D"https://mcusercontent.com/87e974bf491380d57d263ba6e/images/bd=
+3e62a4-e38b-5718-313b-80e80f4e2bac.jpeg" alt=3D"" width=3D"61.2" height=3D=
+"auto" style=3D"display:block;max-width:61.2px;width:61.2px;height:auto"/>=
+</span>
+<![endif]-->
+</div></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;padding-ri=
+ght:0;padding-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gu=
+tterContainerId-26"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"border-collapse:separate" role=3D"presentation">=
+<tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;pad=
+ding-left:0;border:0;border-radius:0" valign=3D"top" id=3D"b26"><table wid=
+th=3D"100%" style=3D"border:0;background-color:transparent;border-radius:0=
+;border-collapse:separate"><tbody><tr><td style=3D"padding-left:48px;paddi=
+ng-right:24px;padding-top:51px;padding-bottom:33px" class=3D"mceTextBlockC=
+ontainer"><div data-block-id=3D"26" class=3D"mceText" id=3D"d26" style=3D"=
+width:100%"><h1 class=3D"last-child"><span style=3D"font-size: 45px"><span=
+ style=3D"font-family: 'Arvo'=2C 'Courier'=2C Georgia=2C serif">Girl=E2=80=
+=99s </span></span><span style=3D"color:#d34583;"><span style=3D"font-size=
+: 45px"><span style=3D"font-family: 'Comic Sans MS'=2C 'Marker Felt-Thin'=
+=2C 'Chalkboard SE'=2C 'Comic Neue'=2C Arial=2C sans-serif">Girls</span></=
+span></span><span style=3D"font-size: 45px"><span style=3D"font-family: 'A=
+rvo'=2C 'Courier'=2C Georgia=2C serif"> Don=E2=80=99t GateKeep=E2=80=A6</s=
+pan></span></h1></div></td></tr></tbody></table></td></tr></tbody></table>=
+</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></ta=
+ble></td></tr></tbody></table><!--[if (gte mso 9)|(IE)]></td></tr></table=
+><![endif]--></td></tr></tbody><tbody data-block-id=3D"11" class=3D"mceWr=
+apper"><tr><td style=3D"background-color:transparent" valign=3D"top" align=
+=3D"center" class=3D"mceSectionBody"><!--[if (gte mso 9)|(IE)]><table ali=
+gn=3D"center" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"66=
+0" style=3D"width:660px;"><tr><td><![endif]--><table border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"max-width:660px" role=
+=3D"presentation"><tbody><tr><td style=3D"background-color:#ffffff" valign=
+=3D"top" class=3D"mceWrapperInner"><table align=3D"center" border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" dat=
+a-block-id=3D"10"><tbody><tr class=3D"mceRow"><td style=3D"background-posi=
+tion:center;background-repeat:no-repeat;background-size:cover" valign=3D"t=
+op"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-botto=
+m:0" valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--5" data-block-i=
+d=3D"-5" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td s=
+tyle=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" val=
+ign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-27"><tabl=
+e border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D=
+"border-collapse:separate" role=3D"presentation"><tbody><tr><td style=3D"p=
+adding-top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0;bord=
+er-radius:0" valign=3D"top" id=3D"b27"><table width=3D"100%" style=3D"bord=
+er:0;background-color:transparent;border-radius:0;border-collapse:separate=
+"><tbody><tr><td style=3D"padding-left:26px;padding-right:24px;padding-top=
+:11px;padding-bottom:14px" class=3D"mceTextBlockContainer"><div data-block=
+-id=3D"27" class=3D"mceText" id=3D"d27" style=3D"width:100%"><p style=3D"l=
+ine-height: 1.5; mso-line-height-alt: 150%; text-align: left; letter-spaci=
+ng: 0px; direction: ltr;">Hey =2C</p><p style=3D"line-heig=
+ht: 1.5; mso-line-height-alt: 150%; text-align: left; letter-spacing: 0px;=
+ direction: ltr;" class=3D"last-child">Here=E2=80=99s the secret to a long=
+-lasting fragrance you won=E2=80=99t find anywhere! And <span style=3D"col=
+or:#d34583;"><span style=3D"font-size: 35px"><span style=3D"background-col=
+or: #ffffff">50%</span></span></span> off any fragrance you purchase from=
+ NOW till the <span style=3D"font-size: 19px">26th December 2025</span></p=
+></div></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><=
+td style=3D"background-color:#ffffff;padding-top:12px;padding-bottom:12px;=
+padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" cl=
+ass=3D"mceImageBlockContainer" align=3D"center" id=3D"b6"><div><!--[if !m=
+so]><!--></div><table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"64%" style=3D"border-collapse:separate;margin:0;ver=
+tical-align:top;max-width:64%;width:64%;height:auto" role=3D"presentation"=
+ data-testid=3D"image-6"><tbody><tr><td style=3D"border:0;border-radius:0;=
+margin:0" valign=3D"top"><img alt=3D"" src=3D"https://mcusercontent.com/87=
+e974bf491380d57d263ba6e/images/7fe3597f-3810-7f9a-82fd-573aeb832c64.gif" w=
+idth=3D"422.40000000000003" height=3D"auto" style=3D"display:block;max-wid=
+th:100%;height:auto;border-radius:0" class=3D"imageDropZone mceImage" data=
+-block-id=3D"6" /></td></tr></tbody></table><div><!--<![endif]--></div><d=
+iv>
+<!--[if mso]>
+<span class=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical=
+-align:top;margin:0"><img role=3D"presentation" class=3D"imageDropZone mce=
+Image" src=3D"https://mcusercontent.com/87e974bf491380d57d263ba6e/images/7=
+fe3597f-3810-7f9a-82fd-573aeb832c64.gif" alt=3D"" width=3D"422.40000000000=
+003" height=3D"auto" style=3D"display:block;max-width:422.40000000000003px=
+;width:422.40000000000003px;height:auto"/></span>
+<![endif]-->
+</div></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;padding-ri=
+ght:0;padding-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gu=
+tterContainerId-28"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"border-collapse:separate" role=3D"presentation">=
+<tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;pad=
+ding-left:0;border:0;border-radius:0" valign=3D"top" id=3D"b28"><table wid=
+th=3D"100%" style=3D"border:0;background-color:transparent;border-radius:0=
+;border-collapse:separate"><tbody><tr><td style=3D"padding-left:24px;paddi=
+ng-right:24px;padding-top:12px;padding-bottom:12px" class=3D"mceTextBlockC=
+ontainer"><div data-block-id=3D"28" class=3D"mceText" id=3D"d28" style=3D"=
+width:100%"><p class=3D"last-child">P.S. The boy=E2=80=99s won=E2=80=99t k=
+now what hit em=E2=80=A6 </p></div></td></tr></tbody></table></td></tr></t=
+body></table></td></tr><tr><td style=3D"background-color:#ffffff;padding-t=
+op:22px;padding-bottom:30px;padding-right:24px;padding-left:24px;border:0;=
+border-radius:0" valign=3D"top" class=3D"mceButtonBlockContainer" align=3D=
+"center" id=3D"b7"><div><!--[if !mso]><!--></div><table align=3D"center"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" da=
+ta-block-id=3D"7" class=3D"mceButtonContainer"><tbody><tr class=3D"mceStan=
+dardButton"><td style=3D"background-color:#d34583;border-radius:50px;text-=
+align:center" valign=3D"top" class=3D"mceButton"><a href=3D"" target=3D"_b=
+lank" class=3D"mceButtonLink" style=3D"background-color:#d34583;border-rad=
+ius:50px;border:2px solid #d34583;color:#000000;display:block;font-family:=
+'Helvetica Neue'=2C Helvetica=2C Arial=2C Verdana=2C sans-serif;font-size:=
+24px;font-weight:normal;font-style:normal;padding:16px 28px;text-decoratio=
+n:none;text-align:center;direction:ltr;letter-spacing:0px" rel=3D"noreferr=
+er">Fill Me In</a></td></tr></tbody></table><div><!--<![endif]--></div><t=
+able align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" data-block-id=3D"7" class=3D"mceButtonContainer"><tbody=
+><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D""
+style=3D"v-text-anchor:middle; width:156.46px; height:64.5px;"
+arcsize=3D"32%"
+strokecolor=3D"#d34583"
+strokeweight=3D"2px"
+fillcolor=3D"#d34583">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #000000;
+display: block;
+font-family: 'Helvetica Neue'=2C Helvetica=2C Arial=2C Verdana=2C sans-ser=
+if;
+font-size: 24;
+font-style: normal;
+font-weight: normal;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+Fill Me In
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><=
+/td></tr></tbody></table></td></tr></tbody></table><!--[if (gte mso 9)|(I=
+E)]></td></tr></table><![endif]--></td></tr></tbody><tbody data-block-id=
+=3D"17" class=3D"mceWrapper"><tr><td style=3D"background-color:transparent=
+" valign=3D"top" align=3D"center" class=3D"mceSectionFooter"><!--[if (gte=
+ mso 9)|(IE)]><table align=3D"center" border=3D"0" cellspacing=3D"0" cellp=
+adding=3D"0" width=3D"660" style=3D"width:660px;"><tr><td><![endif]--><ta=
+ble border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"max-width:660px" role=3D"presentation"><tbody><tr><td style=3D"backgro=
+und-color:#ffffff" valign=3D"top" class=3D"mceWrapperInner"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" role=3D"presentation" data-block-id=3D"16"><tbody><tr class=3D"mceRow"><=
+td style=3D"background-position:center;background-repeat:no-repeat;backgro=
+und-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"=
+padding-top:0;padding-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"m=
+ceColumnId--6" data-block-id=3D"-6" colspan=3D"12" width=3D"100%"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pre=
+sentation"><tbody><tr><td style=3D"background-color:#d34583;padding-top:8p=
+x;padding-bottom:8px;padding-right:8px;padding-left:8px;border:0;border-ra=
+dius:0" valign=3D"top" id=3D"b15"><table align=3D"center" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data=
+-block-id=3D"15" id=3D"section_a41bb61b1d817591cf4748ea4399b46b" class=3D"=
+mceFooterSection"><tbody><tr class=3D"mceRow"><td style=3D"background-colo=
+r:#d34583;background-position:center;background-repeat:no-repeat;backgroun=
+d-size:cover;padding-top:0px;padding-bottom:0px" valign=3D"top"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"12" width=3D"100%" role=3D"pres=
+entation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0" valign=
+=3D"top" class=3D"mceColumn" id=3D"mceColumnId--3" data-block-id=3D"-3" co=
+lspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"pad=
+ding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"=
+ class=3D"mceGutterContainer" id=3D"gutterContainerId-13"><table border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-col=
+lapse:separate" role=3D"presentation"><tbody><tr><td style=3D"padding-top:=
+0;padding-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:0=
+" valign=3D"top" align=3D"center" id=3D"b13"><table width=3D"100%" style=
+=3D"border:0;background-color:transparent;border-radius:0;border-collapse:=
+separate"><tbody><tr><td style=3D"padding-left:16px;padding-right:16px;pad=
+ding-top:12px;padding-bottom:12px" class=3D"mceTextBlockContainer"><div da=
+ta-block-id=3D"13" class=3D"mceText" id=3D"d13" style=3D"display:inline-bl=
+ock;width:100%"><p class=3D"last-child"><span style=3D"color:#ffffff;"><sp=
+an style=3D"font-size: 12px">Not interested in my email content=2C but sti=
+ll down to know the tricks to every fragrance?<br />Update preferences bel=
+ow or click the unsubscribe button to stop these emails.</span><br /><span=
+ style=3D"font-size: 12px">You can </span></span><a href=3D"https://gmail.=
+us13.list-manage.com/profile?u=3D87e974bf491380d57d263ba6e&id=3Db75a2c5963=
+&e=3D20b43c3f93&c=3D943c15da82" style=3D"color: #ffffff;"><span style=3D"fon=
+t-size: 12px">update your preferences</span></a><span style=3D"color:#ffff=
+ff;"><span style=3D"font-size: 12px"> or </span></span><a href=3D"https://=
+gmail.us13.list-manage.com/unsubscribe?u=3D87e974bf491380d57d263ba6e&id=3D=
+b75a2c5963&t=3Db&e=3D20b43c3f93&c=3D943c15da82" style=3D"color: #ffffff;"><s=
+pan style=3D"font-size: 12px">unsubscribe</span></a><span style=3D"color:#=
+ffffff;"><span style=3D"font-size: 12px"><br /><br /><br />=E2=80=94Elixir=
+=E2=80=94by=E2=80=94q=E2=80=94<br />0903-867-33328<br />32 Leha Road=2C Be=
+hind City College=2C Karu. Abuja.<br /></span></span></p></div></td></tr><=
+/tbody></table></td></tr></tbody></table></td></tr><tr><td style=3D"border=
+:0;border-radius:0" valign=3D"top" class=3D"mceLayoutContainer" align=3D"c=
+enter" id=3D"b-2"><table align=3D"center" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"-2"=
+><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;backg=
+round-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presenta=
+tion"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId-=
+-7" data-block-id=3D"-7" colspan=3D"12" width=3D"100%"><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation">=
+<tbody><tr><td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"=
+center" id=3D"b14"><div><div data-block-id=3D"14"><a href=3D"https://gmail=
+=2Eus13.list-manage.com/track/click?u=3D87e974bf491380d57d263ba6e&id=3D6080b=
+e071e&e=3D20b43c3f93" target=3D"_blank" rel=3D"noopener noreferrer"><img=
+ style=3D"max-width:100%" width=3D"137" height=3D"53" alt=3D"Email Marketi=
+ng Powered by Mailchimp" title=3D"Mailchimp Email Marketing" src=3D"https:=
+//cdn-images.mailchimp.com/monkey_rewards/intuit-mc-rewards-2.png" /></a><=
+/div></div></td></tr></tbody></table></td></tr></tbody></table></td></tr><=
+/tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></=
+tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></t=
+d></tr></tbody></table></td></tr></tbody></table><!--[if (gte mso 9)|(IE)=
+]></td></tr></table><![endif]--></td></tr></tbody></table>
+</td>
+</tr>
+</tbody></table>
+</center>
+</body></html>
+--_----------=_MCPart_1874567703--
